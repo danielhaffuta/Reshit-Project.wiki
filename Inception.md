@@ -1,7 +1,7 @@
 we are planning to work according to the scrum method. https://www.youtube.com/watch?v=XU0llRltyFM
 each team member will get tasks which he will have to finish before the next meeting. 
 
-**## features: **
+## **features:**
 in: schedule for students, schedule for teachers, notify the teacher which students needs to go to another class.
 out: mobile application for the software.
 
@@ -12,7 +12,7 @@ out: mobile application for the software.
 4. design the rest of the pages of the project and connecting them to the home page.(14 days)
 5. integrate.(2 days)
 
-**## project's risks: **
+**## project's risks:**
 1. it will take us more time than we planned to finish the project.
 how to prevent: every week we will make a new time assesment according to what we have accomplished.
 2. the difficulty of the project will be greater than our skills.
