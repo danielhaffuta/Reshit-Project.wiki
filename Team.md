@@ -1,4 +1,4 @@
-Dana, Daniel, Lotem, Mor and Mishehu.
+the team: Dana, Daniel, Lotem, Mor and Mishehu.
 
 Var(group) = E((Dana, Daniel, Lotem, Mor and Mishehu)^2) - (E(Dana, Daniel, Lotem, Mor and Mishehu))^2.
 
