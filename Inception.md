@@ -11,7 +11,13 @@ out: mobile application for the software.
 4. design the rest of the pages of the project and connecting them to the home page.(14 days)
 5. integrate.(2 days)
 
-project risks: tbd.
+project's risks: 
+1. it will take us more time than we planned to finish the project.
+how to prevent: every week we will make a new time assesment according to what we have accomplished.
+2. the difficulty of the project will be greater than our skills.
+how to prevent: choose a coding language that we are experienced in, and ask more experienced programmers for help if we need.
+3. the client will change their requirements during the project.
+how to prevent: transparency with the client before starting each step.
 
 we will use eclipse IDE, react, JS(for firebase), Java.
 
@@ -20,4 +26,5 @@ we will generate a firebase link/ the program will be saved on the client's comp
 we will share the code with github.
 
 Coding Conventions according to JS conventions.
+
 
