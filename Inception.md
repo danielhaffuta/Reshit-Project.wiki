@@ -34,4 +34,4 @@ Coding Conventions according to JS conventions.
 
 ## **project diagram:**
 *currently not full - need to meet with the client first to get more detailed information.
-![project's diagram](https://lh5.googleusercontent.com/54-G4EJsMbu8Y9em1fWpBqBr6NQhNPP7tQ8c-upciUBMaOK4pjsvGnC-aURV-F-QkN_bs8mO8Q1XYBimkii4trUT-KLbT7pycPlB=w1920-h948)
+![project's diagram]([project's diagram](https://lh5.googleusercontent.com/54-G4EJsMbu8Y9em1fWpBqBr6NQhNPP7tQ8c-upciUBMaOK4pjsvGnC-aURV-F-QkN_bs8mO8Q1XYBimkii4trUT-KLbT7pycPlB=w1920-h948))
