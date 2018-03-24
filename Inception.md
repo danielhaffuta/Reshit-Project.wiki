@@ -27,7 +27,7 @@ we will use eclipse IDE, react, JS(for firebase), Java.
 we will generate a firebase link/ the program will be saved on the client's computer(will be decided after meeting the client).
 
 ## **code sharing:**
-we will share the code with github.
+we will share the code with GitHub system.
 
 ## **code convention:**
 Coding Conventions according to JS conventions.
