@@ -25,8 +25,11 @@ This document contains a full description of the system. It contains use cases c
 Use cases
 <br>
 [Project Summery](https://drive.google.com/file/d/1C9BKlybL1IIGwIiA5-EnJy9M-JSwOW7u/view)
+<br>
 [UC1](https://drive.google.com/file/d/1lYZpLGBByVowbMNOQl2snhCXhLSXsVIo/view)
+<br>
 [UC2](https://drive.google.com/file/d/1nLk6bvvthJdzabvGJw3gR3mnPaFjSZnj/view)
+<br>
 
 User Stories:
 US1: As a school director, I want to be able to manage all the classes schedules so that everything will be always organized.
