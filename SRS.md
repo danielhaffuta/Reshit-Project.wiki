@@ -2,7 +2,7 @@
 <br>
 
 ## **Introduction**
-<br>
+
 ### **Goal:**
 A flexible Schedule system.
 The teachers and school director can adapt the schedule for each student while updating the parents on any change.
@@ -23,13 +23,9 @@ DB - DataBase
 This document contains a full description of the system. It contains use cases charts and diagrams for the main scenarios and presents the functionality of the system. 
 
 ### **Use cases**
-<br>
 [Project Summery](https://drive.google.com/file/d/1C9BKlybL1IIGwIiA5-EnJy9M-JSwOW7u/view)
-<br>
 [UC1](https://drive.google.com/file/d/1lYZpLGBByVowbMNOQl2snhCXhLSXsVIo/view)
-<br>
 [UC2](https://drive.google.com/file/d/1nLk6bvvthJdzabvGJw3gR3mnPaFjSZnj/view)
-<br>
 
 ## **User Stories:**
 **US1:** As a school director, I want to be able to manage all the classes schedules so that everything will be always organized.
@@ -41,14 +37,16 @@ This document contains a full description of the system. It contains use cases c
 **US4:** As a parent, I want to know which classes my child is learning so that I will know where is he suppose to be and what is he learning.
 
 ## **Hardware Requirements**
-<br>
 Basic access to the internet from any device.
 
 ## **Additional Requirements**
-<br>
 Data base
+<br>
 Secure connection with SSL
 
 ## **User Interface Prototype**
 [Prototype](http://idandvd.hopto.org:8090/)
+To login:
+username:danaco
+password:1234
 
