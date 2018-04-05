@@ -1,5 +1,4 @@
 # **SRS - Software Requirements Specification**
-<br>
 
 ## **Introduction**
 
@@ -46,7 +45,10 @@ Secure connection with SSL
 
 ## **User Interface Prototype**
 [Prototype](http://idandvd.hopto.org:8090/)
+<br>
 To login:
+<br>
 username:danaco
+<br>
 password:1234
 
