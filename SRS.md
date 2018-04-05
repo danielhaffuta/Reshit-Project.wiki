@@ -1,9 +1,9 @@
 # **SRS - Software Requirements Specification**
 <br>
 
-**Introduction**
+## **Introduction**
 <br>
-Goal:
+### **Goal:**
 A flexible Schedule system.
 The teachers and school director can adapt the schedule for each student while updating the parents on any change.
 The system is a web application, its users are the teachers and the school director.
@@ -11,18 +11,18 @@ On each beginning of a year, the school director will update all the schedules f
 project documentation:
 Currently on this wiki. when delivering the program, will upload to a DB.
 
-**Scope:**
+### **Scope:**
 System that holds the classes, teachers and courses for the entire school.
 The system will not include students and parents permissions to use the system. The teachers will update the schedule and print it to the students.
 The project was build with Visual Studio, MySQL.
 
-**Glossary:**
+### **Glossary:**
 DB - DataBase
 
-**Overview:**
+### **Overview:**
 This document contains a full description of the system. It contains use cases charts and diagrams for the main scenarios and presents the functionality of the system. 
 
-**Use cases**
+### **Use cases**
 <br>
 [Project Summery](https://drive.google.com/file/d/1C9BKlybL1IIGwIiA5-EnJy9M-JSwOW7u/view)
 <br>
@@ -31,7 +31,7 @@ This document contains a full description of the system. It contains use cases c
 [UC2](https://drive.google.com/file/d/1nLk6bvvthJdzabvGJw3gR3mnPaFjSZnj/view)
 <br>
 
-**User Stories:**
+## **User Stories:**
 **US1:** As a school director, I want to be able to manage all the classes schedules so that everything will be always organized.
 
 **US2:** As a grade coordinator, I want to be aware of every change in schedule so that I can manage the grade's activity schedule.
@@ -40,14 +40,15 @@ This document contains a full description of the system. It contains use cases c
 
 **US4:** As a parent, I want to know which classes my child is learning so that I will know where is he suppose to be and what is he learning.
 
-**Hardware Requirements**
+## **Hardware Requirements**
 <br>
 Basic access to the internet from any device.
 
-**Additional Requirements**
+## **Additional Requirements**
 <br>
 Data base
 Secure connection with SSL
 
-**User Interface Prototype**
-Prototype
+## **User Interface Prototype**
+[Prototype](http://idandvd.hopto.org:8090/)
+
