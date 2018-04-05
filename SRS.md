@@ -22,6 +22,7 @@ DB - DataBase
 This document contains a full description of the system. It contains use cases charts and diagrams for the main scenarios and presents the functionality of the system. 
 
 ### **Use cases**
+[Actors and stakeholders](https://drive.google.com/file/d/1SK_YZK-PVa5R5erVgrDiSHOjR2s6xrBO/view?usp=sharing)
 [Project Summery](https://drive.google.com/file/d/1C9BKlybL1IIGwIiA5-EnJy9M-JSwOW7u/view)
 [UC1](https://drive.google.com/file/d/1lYZpLGBByVowbMNOQl2snhCXhLSXsVIo/view)
 [UC2](https://drive.google.com/file/d/1nLk6bvvthJdzabvGJw3gR3mnPaFjSZnj/view)
