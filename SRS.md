@@ -1,7 +1,7 @@
-**# SRS - Software Requirements Specification**
+**SRS - Software Requirements Specification**
 <br>
 
-**## Introduction**
+**Introduction**
 <br>
 Goal:
 A flexible Schedule system.
@@ -11,18 +11,18 @@ On each beginning of a year, the school director will update all the schedules f
 project documentation:
 Currently on this wiki. when delivering the program, will upload to a DB.
 
-Scope:
+**Scope:**
 System that holds the classes, teachers and courses for the entire school.
 The system will not include students and parents permissions to use the system. The teachers will update the schedule and print it to the students.
 The project was build with Visual Studio, MySQL.
 
-Glossary:
+**Glossary:**
 DB - DataBase
 
-Overview:
+**Overview:**
 This document contains a full description of the system. It contains use cases charts and diagrams for the main scenarios and presents the functionality of the system. 
 
-Use cases
+**Use cases**
 <br>
 [Project Summery](https://drive.google.com/file/d/1C9BKlybL1IIGwIiA5-EnJy9M-JSwOW7u/view)
 <br>
@@ -31,26 +31,24 @@ Use cases
 [UC2](https://drive.google.com/file/d/1nLk6bvvthJdzabvGJw3gR3mnPaFjSZnj/view)
 <br>
 
-User Stories:
-US1: As a school director, I want to be able to manage all the classes schedules so that everything will be always organized.
+**User Stories:**
+**US1:** As a school director, I want to be able to manage all the classes schedules so that everything will be always organized.
 
-US2: As a grade coordinator, I want to be aware of every change in schedule so that I can manage the grade's activity schedule.
+**US2:** As a grade coordinator, I want to be aware of every change in schedule so that I can manage the grade's activity schedule.
 
-US3: As a class Educator, I want to know which students leave each class so that I can be aware of all my students whereabouts and advancement.
+**US3:** As a class Educator, I want to know which students leave each class so that I can be aware of all my students whereabouts and advancement.
 
-US4: As a parent, I want to know which classes my child is learning so that I will know where is he suppose to be and what is he learning.
+**US4:** As a parent, I want to know which classes my child is learning so that I will know where is he suppose to be and what is he learning.
 
 <br>
-Environmental Requirements
-<br>
-Hardware Requirements
+**Hardware Requirements**
 <br>
 Basic access to the internet from any device.
 
-Additional Requirements
+**Additional Requirements**
 <br>
 Data base
 Secure connection with SSL
 
-User Interface Prototype
+**User Interface Prototype**
 Prototype
