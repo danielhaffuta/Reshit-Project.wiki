@@ -40,4 +40,17 @@ US3: As a class Educator, I want to know which students leave each class so that
 
 US4: As a parent, I want to know which classes my child is learning so that I will know where is he suppose to be and what is he learning.
 
-TBD
+<br>
+Environmental Requirements
+<br>
+Hardware Requirements
+<br>
+Basic access to the internet from any device.
+
+Additional Requirements
+<br>
+Data base
+Secure connection with SSL
+
+User Interface Prototype
+Prototype
