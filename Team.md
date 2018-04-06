@@ -1,6 +1,6 @@
 the team: Dana, Daniel, Lotem, Mor and Mishehu.
 
-Var(group) = E((Dana, Daniel, Lotem, Mor and Mishehu)^2) - (E(Dana, Daniel, Lotem, Mor and Mishehu))^2.
+Variance: our team is composed of two women and three men.
 
 our client is Reshit elementry school. this a private customer.
 currently only this school is interested in this project, but in the future other schools might
