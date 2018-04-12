@@ -22,10 +22,10 @@ DB - DataBase
 This document contains a full description of the system. It contains use cases charts and diagrams for the main scenarios and presents the functionality of the system. 
 
 ### **Use cases**
-[Actors and stakeholders](https://drive.google.com/file/d/1SK_YZK-PVa5R5erVgrDiSHOjR2s6xrBO/view?usp=sharing)<br>
-[Project Summery](https://drive.google.com/file/d/1C9BKlybL1IIGwIiA5-EnJy9M-JSwOW7u/view)<br>
-[UC1](https://drive.google.com/file/d/1lYZpLGBByVowbMNOQl2snhCXhLSXsVIo/view)<br>
-[UC2](https://drive.google.com/file/d/1nLk6bvvthJdzabvGJw3gR3mnPaFjSZnj/view)
+[Actors and stakeholders](https://drive.google.com/open?id=1QI1b_6vEnFI5Uswn2tUlppro7dV2f-iw)<br>
+[Project Summery](https://drive.google.com/open?id=1yDXuWJaFhVaSFWxYC_hWUPQ47X_FIZnY)<br>
+[UC1](https://drive.google.com/open?id=1iXSHIHY9wywxUUyo6wyDv-ZaBtYk01xp)<br>
+[UC2](https://drive.google.com/open?id=1nxd8AymZsIAu4nadbOe1aa7eGjvLFRbW)
 
 ## **User Stories:**
 **US1:** As a school director, I want to be able to manage all the classes schedules so that everything will be always organized.
