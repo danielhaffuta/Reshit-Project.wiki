@@ -53,6 +53,6 @@ Please note: our project focuses on the DB structure so we do not have classes. 
 
 ### **Wireframes**
 
-Related Documentation (links)
-[User Manual](https://github.com/danielhaffuta/Reshit-Project/wiki/User-manual)
-[SDS](https://github.com/danielhaffuta/Reshit-Project/wiki/SDS)
+### **Related Documentation**
+[User Manual](https://github.com/danielhaffuta/Reshit-Project/wiki/User-manual)<br>
+[SDS](https://github.com/danielhaffuta/Reshit-Project/wiki/SDS)<br>
