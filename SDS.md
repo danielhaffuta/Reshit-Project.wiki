@@ -52,6 +52,7 @@ Please note: our project focuses on the DB structure so we do not have classes. 
 <img src="https://i.imgur.com/AkKh0X6.png" width = 400px, height = 250px><br>
 
 ### **Wireframes**
+[wireframes](https://drive.google.com/open?id=1mkb7UHk0ytKUFbvTXS__npZcvInwP0kd)
 
 ### **Related Documentation**
 [User Manual](https://github.com/danielhaffuta/Reshit-Project/wiki/User-manual)<br>
