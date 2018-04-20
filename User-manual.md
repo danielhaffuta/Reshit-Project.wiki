@@ -4,6 +4,7 @@ The application is in the following link: [here](http://idandvd.hopto.org:8090/)
 To login you need to have a valid user name and password.
 
 ## **How To Use Reshit Scheduler**
+to report a bug in the software send an e-mail to the mail address of the administrator.
 
 ## **Login**
 To log in you need to have a user in the system.
