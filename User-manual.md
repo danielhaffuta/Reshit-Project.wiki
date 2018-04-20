@@ -1,6 +1,6 @@
 ### **Introduction**
-Reshit scheduler is a web application that uses to set a schedule for a class.
-The application is in the following link: [here](http://idandvd.hopto.org:8090/)
+Reshit scheduler is a web application that uses to set a schedule for a class.<br>
+The application is in the following link: [here.](http://idandvd.hopto.org:8090/)<br>
 To login you need to have a valid user name and password.
 
 ## **How To Use Reshit Scheduler**
