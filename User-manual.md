@@ -5,6 +5,7 @@ To login you need to have a valid user name and password.
 
 ## **How To Use Reshit Scheduler**
 to report a bug in the software send an e-mail to the mail address of the administrator.
+Each user have their own permissions. To see each user capabilities of the system, go to the relevant paragraph.
 
 ## **Login**
 To log in you need to have a user in the system.
@@ -30,3 +31,5 @@ In each new school year the principal will fill all the teachers, courses and be
 When a teacher writes his evaluation on the students, the calss coordinator must review and confirm the evaluation after the class educator and class coordinator approved.
 
 ## **Administrator Control Panel**
+* Administrator has control of everything in the system, he can set new tables in the DB and change existing ones.
+* Administrator has the ability to set new settings to each user and change users permissions.
