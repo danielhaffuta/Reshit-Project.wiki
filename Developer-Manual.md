@@ -15,7 +15,10 @@ inside you will find:
 * css folder with design files for all the project.
 
 ### **Compile the project**
---TBD--
+Compile the project in Visual Studio.
+
+### **Create new version**
+Create new branch on GitHub and work on it.
 
 ### **Bug reports**
 on [issues](https://github.com/danielhaffuta/Reshit-Project/issues) page on our GitHub
