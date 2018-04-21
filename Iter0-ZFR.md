@@ -19,3 +19,4 @@ in each of the issues there is an estimation for the task with lables.
 ### Retrospective
 
 ### Next Iteration Planning
+the next iteration planning is on this page: [iteration 1](https://github.com/danielhaffuta/Reshit-Project/milestone/2)
