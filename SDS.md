@@ -39,8 +39,7 @@ Note: after speaking with the client we realized that we don't have a lot of ris
 <img src="https://i.imgur.com/h5q4zJi.png" width = 400px, height = 100px><br>
 
 **Classes UML:**<br>
-Please note: our project focuses on the DB structure so we do not have classes. The class diagram below represents the connections between the tables on the DB.<br>
-<img src="https://i.imgur.com/UjfNXDP.png" width = 500px, height = 400px><br>
+<img src="https://i.imgur.com/z04GNNq.png" width = 550px, height = 400px><br>
 ### **Behavior: State Diagrams**
 <img src="https://i.imgur.com/9H99DbM.png" width = 300px, height = 400px><br>
 ### **Non-functional Requirements**
@@ -49,7 +48,7 @@ Please note: our project focuses on the DB structure so we do not have classes. 
 * Our system is a web-application so it is approachable from any device with a browser.
 
 ### **Risk Management**
-<img src="https://i.imgur.com/AkKh0X6.png" width = 400px, height = 250px><br>
+<img src="https://i.imgur.com/6rqvmU2.png" width = 600px, height = 450px><br>
 
 ### **Wireframes**
 [wireframes](https://drive.google.com/open?id=1mkb7UHk0ytKUFbvTXS__npZcvInwP0kd)
