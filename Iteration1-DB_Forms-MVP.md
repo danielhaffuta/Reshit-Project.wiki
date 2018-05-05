@@ -14,6 +14,10 @@
 this iterations is detailed in this milestone page: [iteration 1](https://github.com/danielhaffuta/Reshit-Project/milestone/2)
 Our main project Kanban board is on this page: [board](https://github.com/danielhaffuta/Reshit-Project/projects/1)
 
+## Visual board before iteration 1:
+![before1](https://i.imgur.com/4uLm5J1.png)
+![before2](https://i.imgur.com/503HQnT.png)
+
 ### Total Estimation
 in the issue of iteration 1 attached to the milestone there is an estimation with lables.
 
