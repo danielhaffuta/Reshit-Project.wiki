@@ -21,8 +21,20 @@ Our main project Kanban board is on this page: [board](https://github.com/daniel
 ### Total Estimation
 in the issue of iteration 1 attached to the milestone there is an estimation with lables.
 
+### Product review summary
+Up to now, our application include:
+* An admin page that has access to all the DB tables.
+* A main form that points to all the pages in the system: 
+  * Classes 
+  * Courses
+  * Teachers
+  * Students
+  * Bell system
+  * Evaluation (not covered in this iteration).
+
 ## Documentation
 
 ## Retrospective
 
 ### Next Iteration Planning
+The next iteration planning is on this page: [iteration 2](https://github.com/danielhaffuta/Reshit-Project/wiki/Iteration2-Principal_Page)
