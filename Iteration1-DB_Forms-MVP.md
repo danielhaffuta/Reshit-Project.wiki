@@ -23,6 +23,7 @@ in the issue of iteration 1 attached to the milestone there is an estimation wit
 
 ### Product review summary
 Up to now, our application include:
+* login page.
 * An admin page that has access to all the DB tables.
 * A main form that points to all the pages in the system: 
   * Classes 
@@ -31,10 +32,21 @@ Up to now, our application include:
   * Students
   * Bell system
   * Evaluation (not covered in this iteration).
+  * All the classes that related to the logged in teacher.
+* A class page that shows the schedule of this class.
+our project can be found in this link: [here](https://idandvd.hotpo.org:8090/)<br>
 
 ## Documentation
-
+### Meeting summary
+Meeting was scheduled for next week.
+ 
 ## Retrospective
+All the iteration tasks are completed. we were late on the schedule by one day, we had a meeting to plan the new schedule for tha project and realized the schedule can stay as it is and finish all our next iterations on time.
+
+## Code
+Code review can be found in our project issues.
+after reviewing and confirming the code is understandable and correct we closed the issues.
+[project issues](https://github.com/danielhaffuta/Reshit-Project/issues)
 
 ### Next Iteration Planning
 The next iteration planning is on this page: [iteration 2](https://github.com/danielhaffuta/Reshit-Project/wiki/Iteration2-Principal_Page)
