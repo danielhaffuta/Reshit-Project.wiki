@@ -11,7 +11,7 @@
 * Lotem: Integration and testing.
 
 ### Issues and boards
-this iterations is detailed in this milestone page: [iteration 2](https://github.com/danielhaffuta/Reshit-Project/milestone/3)
+this iterations is detailed in this milestone page: [iteration 2](https://github.com/danielhaffuta/Reshit-Project/milestone/3).<br>
 Our main project Kanban board is on this page: [board](https://github.com/danielhaffuta/Reshit-Project/projects/1)
 
 ## Visual board before iteration 2:
