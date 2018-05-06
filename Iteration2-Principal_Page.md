@@ -1,25 +1,23 @@
 ## Iteration Goals
-* Construction of the development environment.
-* Build all forms to insert data to the DB.
-* Design all forms.
+* set the schedule interface.
+* set option of adding groups to the schedule.
+* Design admin page and principal page.
 
 ## Team Roles
-* Idan: Design and build DB.
-* Mor:  Build student, teacher and evaluation forms.
-* Dana: Build course, class and bell system forms.
-* Daniel: Design the forms.
+* Idan: build schedule and set groups adding.
+* Mor:  build pop up page for adding groups.
+* Dana: build principal page.
+* Daniel: Design the admin and principal page.
 * Lotem: Integration and testing.
 
 ### Issues and boards
-this iterations is detailed in this milestone page: [iteration 1](https://github.com/danielhaffuta/Reshit-Project/milestone/2)
+this iterations is detailed in this milestone page: [iteration 2](https://github.com/danielhaffuta/Reshit-Project/milestone/3)
 Our main project Kanban board is on this page: [board](https://github.com/danielhaffuta/Reshit-Project/projects/1)
 
-## Visual board before iteration 1:
-![before1](https://i.imgur.com/4uLm5J1.png)
-![before2](https://i.imgur.com/503HQnT.png)
+## Visual board before iteration 2:
 
 ### Total Estimation
-in the issue of iteration 1 attached to the milestone there is an estimation with lables.
+in the issue of iteration 2 attached to the milestone there is an estimation with lables.
 
 ## Documentation
 
