@@ -42,7 +42,10 @@ our project can be found in this link: [here](https://idandvd.hotpo.org:8090/)<b
 
 ## Documentation
 ### Meeting summary
-Meeting was scheduled for next week.
+* the client was impressed by the general progress.
+* he suggested to change the font and enlarge the text.
+* he asked to put the schedule in the middle.
+* he will show the application to the principal to give a second opinion.
  
 ## Retrospective
 All the iteration tasks are completed. we were late on the schedule by one day, we had a meeting to plan the new schedule for tha project and realized the schedule can stay as it is and finish all our next iterations on time.
