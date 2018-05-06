@@ -18,6 +18,9 @@ Our main project Kanban board is on this page: [board](https://github.com/daniel
 ![before1](https://i.imgur.com/4uLm5J1.png)
 ![before2](https://i.imgur.com/503HQnT.png)
 
+## Visual board after iteration 1:
+![after1](https://drive.google.com/open?id=17FGJ3y2imYfto7IAout1-0AqXTOlqNlv)
+
 ### Total Estimation
 in the issue of iteration 1 attached to the milestone there is an estimation with lables.
 
