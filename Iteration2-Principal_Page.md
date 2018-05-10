@@ -1,6 +1,7 @@
 ## Iteration Goals
 * set the schedule interface.
 * set option of adding groups to the schedule.
+* build principal page.
 * Design admin page and principal page.
 
 ## Team Roles
@@ -19,8 +20,30 @@ Our main project Kanban board is on this page: [board](https://github.com/daniel
 ### Total Estimation
 in the issue of iteration 2 attached to the milestone there is an estimation with lables.
 
+### Product review summary
+Up to now, our application include:
+* login page.
+* An admin page that has access to all the DB tables.
+* A main form that points to all the pages in the system: 
+  * Classes 
+  * Courses
+  * Teachers
+  * Students
+  * Bell system
+  * Evaluation (not covered in this iteration).
+  * All the classes that related to the logged in teacher.
+* A class page that shows the schedule of this class:
+  * An option to add and see groups in the schedule.
+* A principal page that has editing options like in the main form and inm addition editig schedules. 
+our project can be found in this link: [here](https://idandvd.hotpo.org:8090/)<br>
+
 ## Documentation
 
 ## Retrospective
+
+## Code
+Code review can be found in our project issues.
+after reviewing and confirming the code is understandable and correct we closed the issues.
+[project issues](https://github.com/danielhaffuta/Reshit-Project/issues)
 
 ### Next Iteration Planning
