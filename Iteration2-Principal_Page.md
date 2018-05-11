@@ -47,4 +47,4 @@ after reviewing and confirming the code is understandable and correct we closed 
 [project issues](https://github.com/danielhaffuta/Reshit-Project/issues)
 
 ### Next Iteration Planning
-The next iteration planning is on this page: [iteration 2](https://github.com/danielhaffuta/Reshit-Project/wiki/Iteration3-Teachers_Interface)
+The next iteration planning is on this page: [iteration 3](https://github.com/danielhaffuta/Reshit-Project/wiki/Iteration3-Teachers_Interface)
