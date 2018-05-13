@@ -44,6 +44,8 @@ our project can be found in this link: [here](https://idandvd.hopto.org:8090/)<b
 we will meet with the representative of the school this week.
 
 ## Retrospective
+* We Committed all the iteration tasks in time.
+* We managed to do all the tasks we assigned to our-selfs during the iteration.
 
 ## Code
 Code review can be found in our project issues.
