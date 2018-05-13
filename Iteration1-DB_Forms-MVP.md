@@ -38,7 +38,7 @@ Up to now, our application include:
   * Evaluation (not covered in this iteration).
   * All the classes that related to the logged in teacher.
 * A class page that shows the schedule of this class.
-our project can be found in this link: [here](https://idandvd.hotpo.org:8090/)<br>
+our project can be found in this link: [here](https://idandvd.hopto.org:8090/)<br>
 
 ## Documentation
 ### Meeting summary
