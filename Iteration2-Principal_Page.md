@@ -16,6 +16,8 @@ this iterations is detailed in this milestone page: [iteration 2](https://github
 Our main project Kanban board is on this page: [board](https://github.com/danielhaffuta/Reshit-Project/projects/1)
 
 ## Visual board before iteration 2:
+![before1](https://i.imgur.com/v6Jvewr.png)
+![before2](https://i.imgur.com/iTuMotY.png)
 
 ### Total Estimation
 in the issue of iteration 2 attached to the milestone there is an estimation with lables.
@@ -38,6 +40,8 @@ Up to now, our application include:
 our project can be found in this link: [here](https://idandvd.hotpo.org:8090/)<br>
 
 ## Documentation
+### Meeting summary
+we will meet with the representative of the school this week.
 
 ## Retrospective
 
