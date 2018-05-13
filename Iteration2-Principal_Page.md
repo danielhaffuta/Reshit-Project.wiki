@@ -37,7 +37,7 @@ Up to now, our application include:
 * A class page that shows the schedule of this class:
   * An option to add and see groups in the schedule.
 * A principal page that has editing options like in the main form and inm addition editig schedules. 
-our project can be found in this link: [here](https://idandvd.hotpo.org:8090/)<br>
+our project can be found in this link: [here](https://idandvd.hopto.org:8090/)<br>
 
 ## Documentation
 ### Meeting summary
