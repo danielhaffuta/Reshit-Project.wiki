@@ -49,8 +49,16 @@ our project can be found in this link: [here](https://idandvd.hopto.org:8090/)<b
 
 ## Documentation
 ### Meeting summary
+after meeting the representative of the school we got the following notes:
+* add to each teacher (regular teacher, educator, coordinator and principal) a schedule of their lessons.
+* set navigation buttons in the educator page.
+* build a page to show all the students in the class and not in the main educator page.
+* option to change evaluations in the student page and not from the course page.
+* the coordinator could add a student only to his classes.
 
 ## Retrospective
+we completed all the tasks in the iteration except the SMS system, because we didn't get the useable phone number from 
+the school so we couldn't set the SMS system. this task will be continued in the next iteration.
 
 ## Code
 Code review can be found in our project issues.
@@ -58,3 +66,4 @@ after reviewing and confirming the code is understandable and correct we closed 
 [project issues](https://github.com/danielhaffuta/Reshit-Project/issues)
 
 ### Next Iteration Planning
+The next iteration planning is on this page: [iteration 4](https://github.com/danielhaffuta/Reshit-Project/wiki/Iteration4-Evaluations)
