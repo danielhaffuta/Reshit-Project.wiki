@@ -51,6 +51,8 @@ our project can be found in this link: [here](https://idandvd.hopto.org:8090/)<b
 All the iteration tasks are completed. we were late on the schedule by one day, we had a meeting to plan the new schedule for tha project and realized the schedule can stay as it is and finish all our next iterations on time.
 
 ## Code
+this iteration is Minimum Viable Product because we only established the DB and all adding forms so we can insert data
+to the DB.
 Code review can be found in our project issues.
 after reviewing and confirming the code is understandable and correct we closed the issues.
 [project issues](https://github.com/danielhaffuta/Reshit-Project/issues)
