@@ -52,6 +52,7 @@ we will meet with the representative of the school this week.
 * We managed to do all the tasks we assigned to our-selfs during the iteration.
 
 ## Code
+from lecture: the testing of the principal page and class page wasn't made by the team memebers who wrote the code, but by another memeber of the team who found bugs and made improvement to those pages.
 Code review can be found in our project issues.
 after reviewing and confirming the code is understandable and correct we closed the issues.
 [project issues](https://github.com/danielhaffuta/Reshit-Project/issues)
