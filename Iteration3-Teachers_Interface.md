@@ -21,6 +21,10 @@ Our main project Kanban board is on this page: [board](https://github.com/daniel
 ![before1](https://i.imgur.com/YjOpX9X.png)
 ![before2](https://i.imgur.com/ZZJSsL5.png)
 
+## Visual board after iteration 3:
+![after1](https://i.imgur.com/kFNV1vM.png)
+![after2](https://i.imgur.com/QtNgaaz.png)
+
 ### Total Estimation
 in the issue of iteration 3 attached to the milestone there is an estimation with lables.
 
@@ -61,6 +65,23 @@ we completed all the tasks in the iteration except the SMS system, because we di
 the school so we couldn't set the SMS system. this task will be continued in the next iteration.
 
 ## Code
+#### Tests we made on the code:
+Educator scenario:
+- enter with an educator user name and password.
+- after login check that the access is for his class only including adding students to his class.
+- check access for student's details, scedules and editing the student details.
+- check if group adding works.
+- check if the printing of schedule works.
+- check that the educator has access to all his courses and groups that he teaches.
+
+Coordinator scenario:
+- enter with an coordinator user name and password.
+- after login check that the access is for his classes only.
+- check access for student's details, scedules and editing the student details in his classes.
+- check if group adding works.
+- check if the printing of schedule works.
+- check that the coordinator has access to all his courses and groups that he teaches.
+
 Code review can be found in our project issues.
 after reviewing and confirming the code is understandable and correct we closed the issues.
 [project issues](https://github.com/danielhaffuta/Reshit-Project/issues)
