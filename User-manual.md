@@ -1,11 +1,12 @@
 ### **Introduction**
 Reshit scheduler is a web application that uses to set a schedule for a class.<br>
 The application is in the following link: [here.](http://idandvd.hopto.org:8090/)<br>
-To login you need to have a valid user name and password.
+To login you need to have a valid user name and password otherwise you can't use the website.
 
 ## **How To Use Reshit Scheduler**
 to report a bug in the software send an e-mail to the mail address of the administrator.
 Each user have their own permissions. To see each user capabilities of the system, go to the relevant paragraph.
+if there is no network connection the website will not work.
 
 ## **Login**
 To log in you need to have a user in the system.
@@ -33,8 +34,10 @@ When a teacher writes his evaluation on the students, the calss coordinator must
 
 ## **Principal permissions**
 The principal will have access to all the schedules of all the classes, and access to perform changes in them.
-In each new school year the principal will fill all the teachers, courses and bell system.
-When a teacher writes his evaluation on the students, the calss coordinator must review and confirm the evaluation after the class educator and class coordinator approved.
+the principal can edit: classes, courses, groups, teacher information and students information.
+at the end of the first semester in every year the principal will press a button to pass to the next semester,
+and every year the principal will press a button to increase year and it will move all data to the new year.
+When a teacher writes his evaluation on the students, the principal must review and confirm the evaluation after the class educator and class coordinator approved.
 #### principal page:
 ![principal page picture](https://i.imgur.com/9sjmhbZ.png)
 editing options:<br>
