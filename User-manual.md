@@ -37,7 +37,7 @@ In each new school year the principal will fill all the teachers, courses and be
 When a teacher writes his evaluation on the students, the calss coordinator must review and confirm the evaluation after the class educator and class coordinator approved.
 #### principal page:
 ![principal page picture](https://i.imgur.com/9sjmhbZ.png)
-editing options:
+editing options:<br>
 ![editing options picture](https://i.imgur.com/EumFgKf.png)
 
 ## **Administrator Control Panel**
