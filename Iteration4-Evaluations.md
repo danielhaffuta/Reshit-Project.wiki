@@ -44,7 +44,7 @@ Up to now, our application include:
   * The schedule of the class
   * A list of all the students in the class.
 * A coordinator page that includes all the classes under his resposibility and with the same access as an educator
-to thise classes.
+to these classes.
 * A student page which contains his details and his personal schedule.
 * option for printing a single student report card with a format from the school.
 * option for printing a single student schedule.
@@ -61,6 +61,20 @@ after meeting the representative of the school we got the following notes:
 ## Retrospective
 
 ## Code
+#### tests we maded in the project:
+testing student evaluations form:
+- enter an evaluation to the a curtain course.
+- check if the evaluation was inserted to the right place in the DB.
+- this test passed.
+- we checked a fast transition between 2 fields of evaluation and it failed.
+- currently working to fix it.
+
+testing SMS answers:
+- enter students to a certain group and then choose where to sent te SMS for confirmation.
+- we answer the text with yes, no and verbal confirmation to check all the different ways.
+- check if we got the answers right.
+- this test passed.
+
 Code review can be found in our project issues.
 after reviewing and confirming the code is understandable and correct we closed the issues.
 [project issues](https://github.com/danielhaffuta/Reshit-Project/issues)
