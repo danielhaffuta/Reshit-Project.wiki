@@ -61,7 +61,7 @@ after meeting the representative of the school we got the following notes:
 ## Retrospective
 
 ## Code
-#### tests we maded in the project:
+#### tests we made in this iteration:
 testing student evaluations form:
 - enter an evaluation to the a curtain course.
 - check if the evaluation was inserted to the right place in the DB.
