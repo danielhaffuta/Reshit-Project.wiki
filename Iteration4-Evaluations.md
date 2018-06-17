@@ -59,6 +59,9 @@ after meeting the representative of the school we got the following notes:
 * in the student evalution form add a link list of all the students in the class for transition between evaluations.
 
 ## Retrospective
+In this iteration we finished all forms that are related to the evaluations and the report card.
+We finished most of the tasks on time and solved many bugs in the system.
+we finished the SMS system that asks confirmation from the parents about moving the student to a group instead of a lesson.
 
 ## Code
 #### tests we made in this iteration:
