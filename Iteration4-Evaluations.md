@@ -81,3 +81,28 @@ testing SMS answers:
 Code review can be found in our project issues.
 after reviewing and confirming the code is understandable and correct we closed the issues.
 [project issues](https://github.com/danielhaffuta/Reshit-Project/issues)
+
+
+# Project summary
+
+### Delivery
+The product will be delivered in two forms:
+1. The actual product will be delivered as a Web site in the following address:.
+2. The code releases and product documentation will be delivered in this GitHub repository.
+
+### Project-wide retrospective
+#### Lessons and conclusions
+1. Solutions found in contradiction to the project director can be better than solutions provided by the director, and the team should always rely on their own intuitions as the actual developers.
+2. Limitation should always be presented to the organization at each meeting since as non-developers the client usually doesn't understand the difficulties present to the team 
+3. Documentation is important only to a point at which no one will need it. The project documents should always be concise and accurate to the nature of their purpose.
+
+Overall, the project worked very well and communicatios both inside the team and with the organization were good. The code was written professionally and the product was delivered with high standards. Improvements could have been made by including all the team members in even minor decisions for comprehensive feedback. Challenges were encountered in the form of external services integration such as Firebase, but all challenges were consequentially resolved. The [risk management table](https://github.com/danielhaffuta/Reshit-Project/wiki/SDS) was accurate from the start and due to the risks being thought for the difficulties made by them were easier to handle. Work with the client was very productive and each meeting led to major improvements in the product. At this point, no further support for the product has been discussed.
+
+### Work process
+The work process was done in Agile. each iteration lasted about 2 weeks and in the end of each iteration we held a meeting with the client and got notes to improve our product. Commits were done to the master branch, because the iterations were frequent so was the commits. in the process we made code reviews to each other constently and made the code more efficient. this work process was veryy good for us because we saw advancement in each iteration and we got feedback from the client that helped us make a better priduct for them.
+
+### Testing
+all along the code writing we made scenarios testing to check if owr code does what it suppose to do. 
+we didn't get a chance to do a full workupto the system and check it with all the data.
+
+### Team values perspective
