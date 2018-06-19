@@ -103,6 +103,10 @@ We have learned how to work with clients and how to translate their demands into
 In the next project we will meet with client more frequently and also decline some time consuming features.
 The team communication was great, we met a lot of time and divided the tasks among us and helped each other to fix problems and code.
 
+###
+We designed an UML class diagram like we learned in class.
+the UML class diagram helped us a lot along the project.
+For example: we used the UML to see which classes can and should inherit from which class.
 
 ### Work process
 The work process was done in Agile. Each iteration lasted about 2 weeks and in the end of each iteration we held a meeting with the client and got notes to improve our product. Commits were done to the master branch, because the iterations were frequent and so was the commits. 
@@ -111,12 +115,6 @@ In the process we made code reviews to each other constantly and made the code m
 ### Testing
 All along the code writing we made scenarios testing to check if owe code does what it suppose to do. 
 We didn't get the chance to do a full workup to the system and check it with all the data.
-
-
-###
-We designed an UML class diagram like we learned in class.
-the UML class diagram helped us a lot along the project.
-For example: we used the UML to see which classes can and should inherit from which class.
 
 ### Team values perspective
 
