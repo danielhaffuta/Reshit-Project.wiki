@@ -103,9 +103,9 @@ We have learned how to work with clients and how to translate their demands into
 In the next project we will meet with client more frequently and also decline some time consuming features.
 The team communication was great, we met a lot of time and divided the tasks among us and helped each other to fix problems and code.
 
-###
+### Content from course lecture
 We designed an UML class diagram like we learned in class.
-the UML class diagram helped us a lot along the project.
+The UML class diagram helped us a lot along the project and during the proccess of designing the UML we had a better understanding of the project.
 For example: we used the UML to see which classes can and should inherit from which class.
 
 ### Work process
